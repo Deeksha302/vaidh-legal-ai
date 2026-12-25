@@ -1,0 +1,337 @@
+{"text": "Nisha: This is a preparation meeting about Aster Components and invoice INV-2026-017.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Nisha: Our purpose is to organise the file, not decide which side is telling the truth.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Nisha: The petition says that only INR 80,000 was received, while the original reply says INR 480,000 was paid.", "gold": "FACT", "pred": "FACT"}
+{"text": "Nisha: Neither document includes a court finding resolving that difference.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Meera: The invoice total is INR 480,000.", "gold": "FACT", "pred": "DECISION"}
+{"text": "Meera: I can explain how the finance folder is organised, but I have not checked the bank records myself.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Meera: Please keep the petition's account separate from the respondent's account.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Meera: I do not want our meeting note to turn either assertion into a confirmed payment.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Arjun: The original reply puts the payment on 28 March 2026.", "gold": "FACT", "pred": "DEADLINE"}
+{"text": "Arjun: The corrected reply puts it on 30 March 2026.", "gold": "FACT", "pred": "DEADLINE"}
+{"text": "Arjun: Those are different copies of one response, not two independent confirmations.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Arjun: I suggest keeping both files available so a person opening an older citation can still see the original wording.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Nisha: Agreed.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Nisha: Decision: we will use the corrected reply as the current response for our working comparison and retain the original for tracing older citations.", "gold": "DECISION", "pred": "ACTION_ITEM"}
+{"text": "Nisha: We will clearly label the two dates as statements in the relevant copies.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Nisha: Selecting the correction does not prove that a bank transfer occurred on either date.", "gold": "FACT", "pred": "FACT"}
+{"text": "Meera: I will collect the bank statement entries and any payment advice relating to this invoice and send them to Nisha", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Meera: by 10 April 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Meera: If I cannot locate a payment reference, I will report that gap.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Meera: I will not replace a missing bank record with the date stated in a reply.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Arjun: The petition also mentions a no-dues certificate.", "gold": "FACT", "pred": "FACT"}
+{"text": "Arjun: For this meeting, that means a document saying no further amount is owed.", "gold": "OTHER", "pred": "FACT"}
+{"text": "Arjun: The petition says it was signed under pressure, while the reply calls it voluntary.", "gold": "FACT", "pred": "DECISION"}
+{"text": "Arjun: We need research that addresses both possibilities, rather than searching only for material that favours the client.", "gold": "RECOMMENDATION", "pred": "OTHER"}
+{"text": "Nisha: Decision: the research note must include material that helps and material that limits a further payment claim, where the supplied sources support those descriptions.", "gold": "DECISION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Nisha: Arjun, please prepare the short note", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Nisha: by 11 April 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Nisha: Link the statements about law to the passages you actually used and mark any unanswered question.", "gold": "ACTION_ITEM", "pred": "OTHER"}
+{"text": "Arjun: I accept that action.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Arjun: I will keep the note short and include the source passages, not just case names.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Arjun: I will distinguish what a court says from allegations or examples quoted inside a judgment.", "gold": "ACTION_ITEM", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Arjun: The note will describe the stored sources and will not claim that we have checked every later legal development.", "gold": "OTHER", "pred": "FACT"}
+{"text": "Nisha: We also need someone to ask for a readable copy of the signed no-dues certificate.", "gold": "ACTION_ITEM", "pred": "RECOMMENDATION"}
+{"text": "Nisha: I am recording this as an action, but we have not assigned a person or agreed a deadline for it.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Nisha: Leave both fields unassigned in the meeting record; do not assume that the person chairing the call owns it.", "gold": "OTHER", "pred": "FACT"}
+{"text": "Meera: Could we send a demand letter tomorrow?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Meera: That is a suggestion for discussion, not a commitment from me.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Meera: We have not checked the supporting bank documents, and I do not know whether the certificate copy will arrive in time.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Meera: I would prefer that the record shows this uncertainty clearly.", "gold": "OTHER", "pred": "RECOMMENDATION"}
+{"text": "Nisha: We have not agreed to send a demand letter, and no one is authorised by this meeting to send one.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Nisha: Decision: keep any draft for review until the evidence gaps have been considered.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Nisha: Please distinguish that decision from Meera's proposal, so it does not become an invented task to dispatch a letter.", "gold": "OTHER", "pred": "DECISION"}
+{"text": "Arjun: I will update the comparison table and list the remaining evidence gaps after the bank material arrives.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Arjun: We have not set a deadline for my table update.", "gold": "OTHER", "pred": "DECISION"}
+{"text": "Arjun: The petition's missing payment date must remain missing unless that document itself is supplemented; the reply's date should stay in its own column.", "gold": "RECOMMENDATION", "pred": "DECISION"}
+{"text": "Hema: We booked 3 p.m. tomorrow with the filing desk.", "gold": "SCHEDULED_EVENT", "pred": "DECISION"}
+{"text": "Rishi: Annexure C has seven pages; the index says nine.", "gold": "FACT", "pred": "FACT"}
+{"text": "Hema: Could we speak to the custodian of the signed original before that review?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Rishi: The court hearing is listed for 18 August 2026 at 4:15 p.m.; that is separate from the filing desk slot", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Rishi: I will review and share the agenda for the filing bundle discussion", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Rishi: by 8 August 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Rishi: The same listing communication directs us to upload the supporting bundle by 9 August 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Rishi: I will check and upload the filing bundle bundle after confirming the required documents.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Zain: The file custodian confirmed an internal document inspection for filing bundle on 28 August 2026 at 10 a.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Hema: Is that an indexing error or are two sheets missing?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Zain: The client's scanned copy is seven pages too.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Rishi: Maybe we can file it and supplement the pages later.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Hema: Cancel tomorrow's booking.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Hema: We cannot represent the bundle as complete.", "gold": "DECISION", "pred": "DOCUMENT_STATUS"}
+{"text": "Zain: I'll call the filing desk now to cancel the slot.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Rishi: There is also a signature problem on the authorization.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Hema: Which signatory?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Rishi: The last sheet has initials but no printed name.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Hema: Rishi, check the signed original and annexure numbering", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Hema: by 10 November 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Rishi: I'll compare the signed copy with our seven-page scan.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Hema: Before anyone acts on the annexure numbering, bear this in mind:", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Hema: A missing authorization page could require the bundle to be corrected again.", "gold": "RISK", "pred": "RISK"}
+{"text": "Zain: I will record that potential consequence in the internal filing bundle note.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Rishi: We have not agreed a date for any external correspondence about filing bundle.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Hema: For filing bundle, I would distinguish the procedural order applicable to this file from the contents of a working chronology when assessing legal effect.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Rishi: If the signed original cannot be produced, we might have to proceed without a reliable basis for the annexure numbering.", "gold": "RISK", "pred": "RISK"}
+{"text": "Rishi: Could we include the source of each entry in the annexure numbering?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Hema: Yes, we will use that approach for filing bundle.", "gold": "DECISION", "pred": "ACTION_ITEM"}
+{"text": "Zain: I will handle the source list for filing bundle.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Zain: I should reserve another slot immediately, then?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Hema: No replacement slot until Rishi reports.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Rishi: The missing sheets may have been an unused cover; I am not sure.", "gold": "FACT", "pred": "DOCUMENT_STATUS"}
+{"text": "Hema: Without reaching a conclusion on liability, my reading is this: an unsigned or incomplete annexure may affect the reliability of a representation made in the filing.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Rishi: The citation on my reading sheet for filing bundle is Order VII Rule 1 of the Code of Civil Procedure, 1908.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Zain: The Bharatiya Sakshya Adhiniyam, 2023 is another item on the reading list for filing bundle; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Hema: We don't need to speculate in the status note.", "gold": "RECOMMENDATION", "pred": "DOCUMENT_STATUS"}
+{"text": "Neel: The commissioning email says all fourteen sensors are operational.", "gold": "FACT", "pred": "FACT"}
+{"text": "Gauri: I was on the floor.", "gold": "FACT", "pred": "OTHER"}
+{"text": "Gauri: The last two racks had blank panels.", "gold": "FACT", "pred": "FACT"}
+{"text": "Gauri: The citation on my reading sheet for conveyor installation is Kailash Nath Associates v. Delhi Development Authority, (2015) 4 SCC 136.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Gauri: Is the record sufficient to reach a view?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Neel: An acceptance certificate with a reservation may leave the commissioning obligation open.", "gold": "LEGAL_INTERPRETATION", "pred": "RISK"}
+{"text": "Megha: The Sale of Goods Act, 1930 is another item on the reading list for conveyor installation; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Neel: For conveyor installation, I would distinguish the wording of the obligation and any agreed variation from the conduct recorded in the correspondence when assessing legal effect.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Gauri: If the signed acceptance sheet cannot be produced, we might have to proceed without a reliable basis for the installation milestones.", "gold": "RISK", "pred": "RISK"}
+{"text": "Gauri: Is the Indian Contract Act, 1872 actually applicable to the conveyor installation issue?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Neel: Did the installer say they would come back?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Gauri: He said he was waiting for connectors.", "gold": "FACT", "pred": "OTHER"}
+{"text": "Gauri: It was not in writing.", "gold": "DOCUMENT_STATUS", "pred": "OTHER"}
+{"text": "Ankur: Can we sign the acceptance certificate with a handwritten reservation?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Neel: The certificate uses a checkbox for complete installation; a reservation may be overlooked.", "gold": "RISK", "pred": "RISK"}
+{"text": "Megha: The contract annexure has a separate site acceptance sheet.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Neel: Use the acceptance sheet to establish the exceptions, not the completion checkbox.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Gauri: I'll arrange an inspection with the site engineer on 10 February 2026.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Ankur: Morning or afternoon?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Gauri: We haven't set a time.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Neel: I'll draft a reserved acceptance note after the inspection report is available.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Neel: Before anyone acts on the installation milestones, bear this in mind:", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Neel: Signing a complete-installation form could obscure the uninstalled sensors.", "gold": "RISK", "pred": "RISK"}
+{"text": "Megha: I will record that potential consequence in the internal conveyor installation note.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Gauri: We have not agreed a date for any external correspondence about conveyor installation.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Gauri: Could we include the source of each entry in the installation milestones?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Neel: Yes, make that change to the installation milestones.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Megha: I will put that source information into the conveyor installation note.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Megha: Would it be easier to release the retainer before the engineer arrives?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Neel: No decision to release payment.", "gold": "DECISION", "pred": "OTHER"}
+{"text": "Neel: The invoice status stays disputed.", "gold": "DECISION", "pred": "FACT"}
+{"text": "Gauri: I can give you serial numbers from the rack labels, if the engineer can photograph them.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Ankur: Don't describe the missing sensors as defective; they're not installed.", "gold": "RECOMMENDATION", "pred": "FACT"}
+{"text": "Megha: The client confirmed the consultation on conveyor installation for 9 February 2026 at 2 p.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Neel: The cutoff for the internal issue note is 4 February 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Megha: The file custodian confirmed an internal document inspection for conveyor installation on 26 February 2026 at 10 a.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Gauri: Could we request a further document inspection on 2 March 2026?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Neel: The external appointment for conveyor installation is provisional; do not book it.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Neel: That's an important distinction.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Bhavna: One statement places the discussion in the conference room.", "gold": "FACT", "pred": "FACT"}
+{"text": "Bhavna: The other says it happened near the lift.", "gold": "FACT", "pred": "FACT"}
+{"text": "Om: The typed statement begins with a location the witness didn't mention in her handwritten note.", "gold": "FACT", "pred": "FACT"}
+{"text": "Om: The citation on my reading sheet for witness preparation is Section 63 of the Bharatiya Sakshya Adhiniyam, 2023.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Om: Is the record sufficient to reach a view?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Bhavna: The evidentiary significance of each statement may depend on how it was taken.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Om: Is the Code of Civil Procedure, 1908 actually applicable to the witness preparation issue?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Bhavna: Who typed it?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Fatima: The case assistant prepared both drafts from separate phone calls.", "gold": "FACT", "pred": "DECISION"}
+{"text": "Om: Should we give both witnesses the same draft chronology so they can correct it?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Bhavna: No, we need independent accounts.", "gold": "DECISION", "pred": "RECOMMENDATION"}
+{"text": "Bhavna: Do not show either witness the other's version.", "gold": "DECISION", "pred": "DOCUMENT_STATUS"}
+{"text": "Fatima: The handwritten note has a coffee stain over part of the address.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Om: I'll ask the case assistant for the original notes", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Om: by 2 March 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Bhavna: And the contemporaneous call notes, if they exist.", "gold": "ACTION_ITEM", "pred": "DOCUMENT_STATUS"}
+{"text": "Om: I'll include those in the request.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Bhavna: Before anyone acts on the inconsistency chart, bear this in mind:", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Bhavna: Circulating a shared chronology could contaminate the independent recollections.", "gold": "RISK", "pred": "RISK"}
+{"text": "Fatima: I will record that potential consequence in the internal witness preparation note.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Om: We have not agreed a date for any external correspondence about witness preparation.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Fatima: Could we call the witness again to ask an open question about the location?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Bhavna: Yes, but do not suggest either room.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Fatima: I'll arrange an independent follow-up with the witness once we receive her original note.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Om: I do not know what dates she is available.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Bhavna: Please don't assign a meeting date in the minutes.", "gold": "OTHER", "pred": "RECOMMENDATION"}
+{"text": "Bhavna: The registry has confirmed a separate procedural listing in this matter for 27 February 2026 at 2 p.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Bhavna: The case diary records a deadline of 25 February 2026 for filing the supporting papers.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Bhavna: I will check and upload the witness preparation bundle after confirming the required documents.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Fatima: I will send the preparation note for witness preparation", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Fatima: by 24 February 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Fatima: I have reserved 14 March 2026 at 11 a.m. with our records team to review the initial witness notes.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Fatima: Understood.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Fatima: Her availability is unknown.", "gold": "OTHER", "pred": "FACT"}
+{"text": "Janvi: HR's sheet shows eleven leave days at exit.", "gold": "FACT", "pred": "FACT"}
+{"text": "Abbas: The employee says fourteen; he sent a screenshot from the portal.", "gold": "FACT", "pred": "FACT"}
+{"text": "Dinesh: Could we meet to review the leave reconciliation before we speak to the client?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Janvi: Yes, I have booked our internal follow-up for 19 March 2026, 2 p.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Abbas: I will prepare the internal brief on the exit settlement issues alone", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Abbas: by 14 March 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Dinesh: I have reserved 30 March 2026 at 11 a.m. with our records team to review the leave register export.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Abbas: Could we request a further document inspection on 7 April 2026?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Janvi: The proposed client appointment for exit settlement has not been approved.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Janvi: What date was that screenshot captured?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Abbas: It is dated before the final working day.", "gold": "FACT", "pred": "DOCUMENT_STATUS"}
+{"text": "Abbas: I don't see an adjustment for the last week.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Abbas: A provisional settlement could omit the adjustment for the final working week.", "gold": "RISK", "pred": "RISK"}
+{"text": "Janvi: Can we keep that uncertainty visible while we check the leave register export?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Dinesh: Maybe we can settle on twelve days and finish the paperwork.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Janvi: We have not agreed a compromise.", "gold": "DECISION", "pred": "OTHER"}
+{"text": "Dinesh: Withdraw that figure from the proposal; we should do a fresh reconciliation.", "gold": "DECISION", "pred": "RECOMMENDATION"}
+{"text": "Abbas: I'll request the detailed leave register and final payroll entry", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Abbas: by 25 March 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Janvi: Please distinguish accrued leave from leave eligible for encashment.", "gold": "OTHER", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Abbas: The HR policy is in the file, but I haven't read the relevant version.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Dinesh: I will compare the calculation with the applicable policy after the records arrive.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Janvi: We need to know which policy version was effective then.", "gold": "OPEN_QUESTION", "pred": "OTHER"}
+{"text": "Dinesh: I'll include the effective dates in my comparison.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Janvi: Without reaching a conclusion on liability, my reading is this: the leave policy may distinguish accrued days from days eligible for encashment.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Abbas: Our brief has a reference to Kailash Nath Associates v. Delhi Development Authority, (2015) 4 SCC 136; its applicability still needs checking.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Dinesh: The Industrial Disputes Act, 1947 is another item on the reading list for exit settlement; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Janvi: For exit settlement, I would distinguish the operative employment terms and any applicable policy from an entry in an internal register when assessing legal effect.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Abbas: If the leave register export cannot be produced, we might have to proceed without a reliable basis for the leave reconciliation.", "gold": "RISK", "pred": "RISK"}
+{"text": "Janvi: Should we send a provisional settlement sheet for signature?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Abbas: I would avoid that until the numbers are checked.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Janvi: No signature request yet.", "gold": "DECISION", "pred": "OTHER"}
+{"text": "Mitali: The map in the buyer's folder places the marker on the road.", "gold": "FACT", "pred": "FACT"}
+{"text": "Satyam: The older hand sketch places it inside the compound.", "gold": "FACT", "pred": "DOCUMENT_STATUS"}
+{"text": "Mitali: Neither drawing shows a scale I can read.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Nusrat: The client asked whether the fence can be moved this weekend.", "gold": "FACT", "pred": "RECOMMENDATION"}
+{"text": "Mitali: Without reaching a conclusion on liability, my reading is this: a sketch may describe an asserted boundary without establishing its surveyed position.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Satyam: Our brief has a reference to Dahiben v. Arvindbhai Kalyanji Bhanusali, (2020) 7 SCC 366; its applicability still needs checking.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Nusrat: The Registration Act, 1908 is another item on the reading list for boundary review; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Satyam: Which provision, if any, would make the Transfer of Property Act, 1882 material to boundary review?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Satyam: We could instruct the contractor to follow the newer sketch.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Mitali: Do not authorize fencing based on either sketch.", "gold": "DECISION", "pred": "FACT"}
+{"text": "Nusrat: The surveyor may have original field measurements.", "gold": "FACT", "pred": "DOCUMENT_STATUS"}
+{"text": "Satyam: Moving the fence now could trigger a dispute over encroachment.", "gold": "RISK", "pred": "RISK"}
+{"text": "Mitali: Can we keep that uncertainty visible while we check the dated survey sheets?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Satyam: We have not agreed a date for any external correspondence about boundary review.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Mitali: For boundary review, I would distinguish the terms of the operative written instrument from the description used for internal comparison when assessing legal effect.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Satyam: If the dated survey sheets cannot be produced, we might have to proceed without a reliable basis for the boundary reference comparison.", "gold": "RISK", "pred": "RISK"}
+{"text": "Satyam: I'll contact the surveyor and ask for the field notes", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Satyam: by 12 April 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Mitali: Ask about the reference markers as well.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Satyam: Yes, I'll include those in the request.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Nusrat: When those arrive, I'll compare the sketches against the recorded measurements.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Mitali: No calendar deadline for that comparison.", "gold": "OTHER", "pred": "DECISION"}
+{"text": "Satyam: We should state that the client's account of the boundary is not a verified finding.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Mitali: Yes.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Mitali: The boundary location remains unresolved.", "gold": "FACT", "pred": "FACT"}
+{"text": "Mitali: Our internal team diary shows a review of boundary review on 10 April 2026 at 10 a.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Nusrat: I will send the preparation note for boundary review", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Nusrat: by 1 April 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Nusrat: The file custodian confirmed an internal document inspection for boundary review on 20 April 2026 at 10 a.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Nusrat: The photographs will be useful, but they cannot establish the surveyed line.", "gold": "RECOMMENDATION", "pred": "DOCUMENT_STATUS"}
+{"text": "Lavanya: The declaration says the adviser knows a director of a supplier, but doesn't say which.", "gold": "FACT", "pred": "FACT"}
+{"text": "Yusuf: The adviser worked on two unrelated transactions last month.", "gold": "FACT", "pred": "DECISION"}
+{"text": "Lavanya: We need to avoid assuming the relationship affects both.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Lavanya: Without reaching a conclusion on liability, my reading is this: a relationship disclosure alone may not determine whether a particular transaction is affected.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Yusuf: Our brief has a reference to Section 188 of the Companies Act, 2013; its applicability still needs checking.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Trisha: The Information Technology Act, 2000 is another item on the reading list for conflict disclosure; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Yusuf: Is the Companies Act, 2013 actually applicable to the conflict disclosure issue?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Trisha: Could we clear the adviser for the current transaction based on the declaration alone?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Lavanya: Not yet; keep the adviser out of the transaction review until details are provided.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Yusuf: Does that mean the adviser has been found to have a conflict?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Lavanya: No.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Lavanya: We have not established that.", "gold": "FACT", "pred": "OTHER"}
+{"text": "Trisha: I will send a request for the supplier name and transaction details", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Trisha: by 4 May 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Yusuf: The adviser may have access to the diligence folder already.", "gold": "FACT", "pred": "DOCUMENT_STATUS"}
+{"text": "Lavanya: Yusuf, check whether access is active and report back", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Lavanya: on 5 May 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Yusuf: I'll verify the actual permissions, not the invitation email.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Trisha: The concern on conflict disclosure is practical: the adviser could gain access to restricted diligence information before the relationship is clarified.", "gold": "RISK", "pred": "RISK"}
+{"text": "Yusuf: Who can confirm the underlying signed disclosure?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Yusuf: We have not agreed a date for any external correspondence about conflict disclosure.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Yusuf: Could we include the source of each entry in the affected matter list?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Lavanya: Yes, we will use that approach for conflict disclosure.", "gold": "DECISION", "pred": "ACTION_ITEM"}
+{"text": "Trisha: I will revise the affected matter list accordingly.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Trisha: Should we announce the conflict to the whole project team?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Lavanya: No announcement.", "gold": "DECISION", "pred": "OTHER"}
+{"text": "Lavanya: Restrict the working note to the review group.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Yusuf: The declaration needs to be retained in the record with its current wording.", "gold": "RECOMMENDATION", "pred": "FACT"}
+{"text": "Yusuf: Can I have a meeting date for reviewing affected matter list?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Trisha: The records team confirmed the internal review for 1 May 2026 at 2 p.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Lavanya: Please finish the conflict disclosure issue list", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Lavanya: by 21 April 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Trisha: I have reserved 8 May 2026 at 11 a.m. with our records team to review the signed disclosure.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Lavanya: Yes, without adding a conclusion about the relationship.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Siddhi: The text of clause four in the board pack changed after Friday's agenda was sent.", "gold": "FACT", "pred": "FACT"}
+{"text": "Ranjit: The new version says authorization includes borrowing.", "gold": "FACT", "pred": "FACT"}
+{"text": "Ranjit: The agenda version doesn't.", "gold": "FACT", "pred": "FACT"}
+{"text": "Alia: Our next internal board pack call is in the calendar for 29 June 2026 at 10 a.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Siddhi: The cutoff for the internal issue note is 22 June 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Ranjit: What if we meet with the client on 13 July 2026 at 11 a.m.?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Siddhi: The proposed client appointment for board pack has not been approved.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Siddhi: Was that wording adopted, or just proposed?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Alia: I have a redline from the secretary but no signed record.", "gold": "DOCUMENT_STATUS", "pred": "DOCUMENT_STATUS"}
+{"text": "Ranjit: Can we substitute the latest draft in the board pack?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Siddhi: Not without confirming approval.", "gold": "DECISION", "pred": "OTHER"}
+{"text": "Siddhi: Preserve the circulated version.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Alia: I'll ask the secretary for the approved resolution and meeting record", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Alia: by 5 July 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Ranjit: The agenda file is marked final, but so is the redline.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Siddhi: Ranjit, compare clause four across those versions", "gold": "ACTION_ITEM", "pred": "DECISION"}
+{"text": "Siddhi: by 6 July 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Ranjit: That can be done without the signed copy, provided the conclusion is provisional.", "gold": "FACT", "pred": "FACT"}
+{"text": "Alia: The concern on board pack is practical: a borrowing instruction could be based on an unapproved draft.", "gold": "RISK", "pred": "RISK"}
+{"text": "Ranjit: Who can confirm the underlying agenda and resolution drafts?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Ranjit: We have not agreed a date for any external correspondence about board pack.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Alia: Could I send the revised pack to the directors now?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Siddhi: No; the draft remains internal.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Ranjit: We should also note which version was actually circulated.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Ranjit: The citation on my reading sheet for board pack is Section 188 of the Companies Act, 2013.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Ranjit: Is the record sufficient to reach a view?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Siddhi: A resolution proposed in a board pack may not establish the authority actually adopted.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Alia: The Indian Contract Act, 1872 is another item on the reading list for board pack; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Siddhi: Yes, distinguish circulation from formal adoption.", "gold": "DECISION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Nandita: This worksheet records a reading at 10:20, but the sampling point column is blank.", "gold": "FACT", "pred": "FACT"}
+{"text": "Zubin: The email calls it the north outlet.", "gold": "FACT", "pred": "FACT"}
+{"text": "Nandita: That may be the planned location, not where it was measured.", "gold": "FACT", "pred": "FACT"}
+{"text": "Rohit: The equipment log might have coordinates.", "gold": "FACT", "pred": "RISK"}
+{"text": "Rohit: Could we meet to review the monitoring evidence mapping before we speak to the client?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Nandita: The records team has confirmed the inspection appointment for environmental records on 29 July 2026 at 11:30 a.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Zubin: I will prepare the internal brief on the environmental records issues alone", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Zubin: by 19 July 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Zubin: Could we enter north outlet and flag it as assumed?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Nandita: Leave the location field blank; the email can be listed as a separate assertion.", "gold": "DECISION", "pred": "FACT"}
+{"text": "Rohit: I will obtain the signed field log and equipment record", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Rohit: by 7 August 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Nandita: Before anyone acts on the monitoring evidence mapping, bear this in mind:", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Nandita: The report could attach a result to the wrong outlet.", "gold": "RISK", "pred": "RISK"}
+{"text": "Rohit: I will record that potential consequence in the internal environmental records note.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Zubin: Could we include the source of each entry in the monitoring evidence mapping?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Nandita: Include the sources in the monitoring evidence mapping, please.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Rohit: I will revise the monitoring evidence mapping accordingly.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Zubin: Can the field log show which sample bottle matches the reading?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Rohit: I'll look for that identifier too.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Nandita: Zubin, compare the reading time and sample ID once Rohit has the records.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Zubin: There is no agreed date for completing that comparison.", "gold": "OTHER", "pred": "OTHER"}
+{"text": "Zubin: Our brief has a reference to Arjun Panditrao Khotkar v. Kailash Kushanrao Gorantyal, (2020) 7 SCC 1; its applicability still needs checking.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Zubin: Is the record sufficient to reach a view?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Nandita: A reading may not establish the sampling location without a matching field record.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Zubin: Is the Environment (Protection) Act, 1986 actually applicable to the environmental records issue?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Rohit: Should the status report say compliant on the assumption it was the north outlet?", "gold": "RECOMMENDATION", "pred": "OPEN_QUESTION"}
+{"text": "Nandita: No compliance statement until the location and relevant records are verified.", "gold": "DECISION", "pred": "FACT"}
+{"text": "Zubin: The existing report should state the missing field.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Meenakshi: The permit copy says ending 7194.", "gold": "FACT", "pred": "FACT"}
+{"text": "Meenakshi: The application says 7914.", "gold": "FACT", "pred": "FACT"}
+{"text": "Rafik: The chassis number line is cropped on the scan.", "gold": "DOCUMENT_STATUS", "pred": "FACT"}
+{"text": "Naren: The records team has confirmed the inspection appointment for transport permit on 14 August 2026 at 4:15 p.m.", "gold": "SCHEDULED_EVENT", "pred": "SCHEDULED_EVENT"}
+{"text": "Meenakshi: The cutoff for the internal issue note is 2 August 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Meenakshi: Could this be a replacement vehicle?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Naren: The dispatch team mentioned a substitution but sent no revised application.", "gold": "FACT", "pred": "DECISION"}
+{"text": "Rafik: Dispatch could use a permit for the wrong vehicle.", "gold": "RISK", "pred": "RISK"}
+{"text": "Meenakshi: Can we keep that uncertainty visible while we check the vehicle registration record?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Rafik: Could we include the source of each entry in the identifier comparison?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Meenakshi: Include the sources in the identifier comparison, please.", "gold": "DECISION", "pred": "DECISION"}
+{"text": "Naren: I will handle the source list for transport permit.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Rafik: Maybe we should correct the application number ourselves to match the permit.", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Meenakshi: Do not alter either document; verify the registered vehicle first.", "gold": "DECISION", "pred": "ACTION_ITEM"}
+{"text": "Naren: I'll request a readable permit copy, application history and registration certificate", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Naren: by 24 August 2026.", "gold": "DEADLINE", "pred": "DEADLINE"}
+{"text": "Rafik: We need the full identifier, not only the last four digits.", "gold": "ACTION_ITEM", "pred": "RECOMMENDATION"}
+{"text": "Naren: I'll ask for the complete registration and chassis details.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Meenakshi: Rafik, prepare a comparison of the identifiers once that material arrives.", "gold": "ACTION_ITEM", "pred": "ACTION_ITEM"}
+{"text": "Rafik: There is no specified date for the comparison.", "gold": "OTHER", "pred": "FACT"}
+{"text": "Rafik: The authority named in the brief is the Motor Vehicles Act, 1988.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Rafik: Is the record sufficient to reach a view?", "gold": "OPEN_QUESTION", "pred": "OPEN_QUESTION"}
+{"text": "Meenakshi: A permit number matching one copy may not establish the registered vehicle's identity.", "gold": "LEGAL_INTERPRETATION", "pred": "LEGAL_INTERPRETATION"}
+{"text": "Naren: The Bharatiya Sakshya Adhiniyam, 2023 is another item on the reading list for transport permit; its relevance is not settled.", "gold": "LEGAL_REFERENCE", "pred": "LEGAL_REFERENCE"}
+{"text": "Naren: Should we tell dispatch that the replacement is approved?", "gold": "RECOMMENDATION", "pred": "RECOMMENDATION"}
+{"text": "Meenakshi: No, the substitution is only a reported possibility.", "gold": "DECISION", "pred": "FACT"}
+{"text": "Rafik: The permit user has not confirmed that the vehicles are the same.", "gold": "FACT", "pred": "FACT"}
+{"text": "Meenakshi: Leave the status unresolved.", "gold": "ACTION_ITEM", "pred": "DECISION"}

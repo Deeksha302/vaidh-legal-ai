@@ -1,0 +1,11 @@
+pymupdf
+rank-bm25
+streamlit
+pytesseract
+pillow
+pandas
+numpy
+torch
+transformers
+sentence-transformers
+scikit-learn

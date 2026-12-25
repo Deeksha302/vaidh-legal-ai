@@ -1,0 +1,9 @@
+{
+  "shared:a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c": {
+    "sha256": "a2bc77cfd4e5c3be719ea86ec0726ff6cb65573e87858bb446fe8f16fc464a8c",
+    "scope": "shared",
+    "aliases": [
+      "controlled_ocr_en_scan.pdf"
+    ]
+  }
+}
